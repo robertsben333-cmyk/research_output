@@ -1,14 +1,14 @@
 {
-  "generation_timestamp": "2026-12-04T18:03:05.537Z",
+  "generation_timestamp": "2026-12-04 18:08:01 UTC",
   "covered_report_window": {
     "start": "2026-12-04T16:00:00-05:00",
     "end": "2026-12-07T09:30:00-05:00",
     "description": "Friday December 4 after U.S. close plus Monday December 7 before U.S. open, Eastern time"
   },
-  "report_type": "full_ranked_earnings_report",
-  "market_context_summary": "November U.S. payrolls fell 6,000; Federal Reserve meeting December 8-9 adds macro uncertainty.",
-  "companies_reviewed_count": 4,
-  "companies_reviewed_count_definition": "Four individually checked candidates MOMO, GWH, GME and AZO; not an exhaustive count.",
+  "report_type": "provisional_ranked_earnings_report",
+  "market_context_summary": "U.S. employment report December 4 and Federal Reserve meeting December 8-9 are macro catalysts.",
+  "companies_reviewed_count": 2,
+  "companies_reviewed_count_definition": "Two individually evaluated candidates, MOMO and GWH; calendar screening is not exhaustive.",
   "qualified_companies_count": 1,
   "top_setups": {
     "upward": [],
@@ -24,43 +24,35 @@
       "company": "Hello Group Inc.",
       "timing": "2026-12-07 before U.S. market open",
       "direction_call": "Neutral / No Edge",
-      "direction_score": -3.33,
-      "reversal_risk": 53.33,
-      "reversal_risk_interpretation": "Illustrative upside reversal risk to modest negative tilt; not a probability of reversing a neutral call.",
-      "disparity": 5,
+      "direction_score": null,
+      "reversal_risk": null,
+      "reversal_risk_interpretation": "Not scored because a neutral call has no opposite direction.",
+      "disparity": null,
       "confidence": "Low",
       "expected_driver": "Q3 revenue and overseas growth durability",
       "key_risk_to_call": "Domestic weakness or stronger overseas growth",
       "evidence_quality": "Moderate primary operating evidence; weak revisions and options data",
-      "pass_agreement": "All neutral; modest sign disagreement",
+      "pass_agreement": "Independent three-pass consensus not established.",
       "method_update_note": "None; persistent lessons unavailable",
       "one_sentence_thesis": "Fast overseas growth competes with falling group revenue and uncertain expectations.",
       "market_expectation_summary": "Management guided Q3 revenue to RMB 2.4-2.5 billion; MarketBeat estimates $363.74 million revenue and $0.1996 EPS; basis and exchange rate may differ.",
       "upside_case_summary": "Overseas growth and domestic paying users prove resilient, with firm guidance.",
       "downside_case_summary": "Domestic decline overwhelms international growth or forward guidance weakens.",
-      "options_or_positioning_summary": "Event implied move unavailable; 2.53% of outstanding shares short per Stock Analysis, as reported, not necessarily current.",
+      "options_or_positioning_summary": "Implied event move unavailable; third-party source reports 2,604,376 shares short as of November 13.",
       "analyst_revision_summary": "Comparable recent consensus revisions unavailable.",
       "social_sentiment_summary": "Insufficient representative recent social or customer data.",
       "key_sources": [
-        "https://ir.hellogroup.com/news-releases/news-release-details/hello-group-report-third-quarter-2026-results-december-7-2026",
+        "https://momoinc.gcs-web.com/node/9151/pdf",
         "https://www.hellogroup.com/newsroom/hello-group-q2-2026-financial-results",
         "https://www.marketbeat.com/earnings/reports/2026-12-7-momo-inc-stock/",
-        "https://stockanalysis.com/stocks/momo/statistics/"
+        "https://equibles.com/stocks/momo/short-interest"
       ]
     }
   ],
   "screened_exclusions": [
     {
       "ticker": "GWH",
-      "reason": "Ceased operations and entered Chapter 7; calendar entry unreliable."
-    },
-    {
-      "ticker": "GME",
-      "reason": "Company announced December 8, outside window."
-    },
-    {
-      "ticker": "AZO",
-      "reason": "Company confirms December 8 before open, outside window."
+      "reason": "Ceased operations and entered Chapter 7; automated calendar entry unreliable."
     }
   ],
   "research_allocation_view": {
@@ -73,20 +65,10 @@
     "plain_statement": "This is a research prioritization model, not financial advice."
   },
   "consensus_method_note": {
-    "passes_completed": true,
-    "direction_scores": [
-      -10,
-      0,
-      0
-    ],
-    "reversal_risks": [
-      55,
-      50,
-      55
-    ],
-    "disparity_definition": "Half the sum of direction score range divided by two and reversal-risk range, on 0-100 scale.",
-    "disparity": 5,
-    "lessons_review": "Persistent memory unavailable; review could not be completed; no method change."
+    "passes_completed": false,
+    "disparity": null,
+    "lessons_review": "Persistent memory unavailable; lessons review not completed.",
+    "limitation": "Three fully independent passes were not established; numeric consensus and disparity withheld."
   },
   "detailed_company_sections": [
     {
@@ -95,28 +77,28 @@
       "company": "Hello Group Inc.",
       "timing": "2026-12-07 before U.S. market open",
       "direction_call": "Neutral / No Edge",
-      "direction_score": -3.33,
-      "reversal_risk": 53.33,
-      "reversal_risk_interpretation": "Illustrative upside reversal risk to modest negative tilt; not a probability of reversing a neutral call.",
-      "disparity": 5,
+      "direction_score": null,
+      "reversal_risk": null,
+      "reversal_risk_interpretation": "Not scored because a neutral call has no opposite direction.",
+      "disparity": null,
       "confidence": "Low",
       "expected_driver": "Q3 revenue and overseas growth durability",
       "key_risk_to_call": "Domestic weakness or stronger overseas growth",
       "evidence_quality": "Moderate primary operating evidence; weak revisions and options data",
-      "pass_agreement": "All neutral; modest sign disagreement",
+      "pass_agreement": "Independent three-pass consensus not established.",
       "method_update_note": "None; persistent lessons unavailable",
       "one_sentence_thesis": "Fast overseas growth competes with falling group revenue and uncertain expectations.",
       "market_expectation_summary": "Management guided Q3 revenue to RMB 2.4-2.5 billion; MarketBeat estimates $363.74 million revenue and $0.1996 EPS; basis and exchange rate may differ.",
       "upside_case_summary": "Overseas growth and domestic paying users prove resilient, with firm guidance.",
       "downside_case_summary": "Domestic decline overwhelms international growth or forward guidance weakens.",
-      "options_or_positioning_summary": "Event implied move unavailable; 2.53% of outstanding shares short per Stock Analysis, as reported, not necessarily current.",
+      "options_or_positioning_summary": "Implied event move unavailable; third-party source reports 2,604,376 shares short as of November 13.",
       "analyst_revision_summary": "Comparable recent consensus revisions unavailable.",
       "social_sentiment_summary": "Insufficient representative recent social or customer data.",
       "key_sources": [
-        "https://ir.hellogroup.com/news-releases/news-release-details/hello-group-report-third-quarter-2026-results-december-7-2026",
+        "https://momoinc.gcs-web.com/node/9151/pdf",
         "https://www.hellogroup.com/newsroom/hello-group-q2-2026-financial-results",
         "https://www.marketbeat.com/earnings/reports/2026-12-7-momo-inc-stock/",
-        "https://stockanalysis.com/stocks/momo/statistics/"
+        "https://equibles.com/stocks/momo/short-interest"
       ]
     }
   ],
