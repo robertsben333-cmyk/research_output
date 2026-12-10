@@ -1,0 +1,171 @@
+{
+  "generation_timestamp": "2026-12-10T18:02:01Z",
+  "covered_report_window": {
+    "start": "2026-12-10T16:00:00-05:00",
+    "end": "2026-12-11T09:30:00-05:00",
+    "description": "Thursday December 10 after U.S. close and Friday December 11 before U.S. open, Eastern time"
+  },
+  "report_type": "provisional_ranked_earnings_report",
+  "market_context_summary": "Federal Reserve raised rates December 9; U.S. equities fell sharply on December 10.",
+  "companies_reviewed_count": 2,
+  "companies_reviewed_count_definition": "Two company setups reviewed in depth, not a count of the entire calendar.",
+  "top_setups": {
+    "upward": [],
+    "downward": [],
+    "neutral_or_mixed": [
+      "COST",
+      "PL"
+    ]
+  },
+  "ranked_companies": [
+    {
+      "rank": 1,
+      "ticker": "COST",
+      "company": "Costco Wholesale",
+      "timing": "2026-12-10 after market close",
+      "direction_call": "Neutral / No Edge",
+      "direction_score": null,
+      "reversal_risk": null,
+      "disparity": null,
+      "confidence": "Low",
+      "expected_driver": "Membership fee growth and core comparable sales",
+      "key_risk_to_call": "High valuation versus resilient demand",
+      "evidence_quality": "Moderate",
+      "pass_agreement": "Three independent passes not established",
+      "method_update_note": "None; persistent lessons inaccessible",
+      "one_sentence_thesis": "Strong pre-reported sales meet a demanding valuation, leaving the direction uncertain.",
+      "market_expectation_summary": "Kiplinger cites $4.93 EPS and $74.8 billion revenue.",
+      "upside_case_summary": "Membership and core comparable sales sustain growth with resilient margins.",
+      "downside_case_summary": "Membership growth, margins or forward demand disappoint against a premium valuation.",
+      "options_or_positioning_summary": "December 9 options-implied move approximately 3.07%, according to Benzinga.",
+      "analyst_revision_summary": "Recent comparable EPS revision trend not established.",
+      "key_sources": [
+        "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks",
+        "https://s201.q4cdn.com/287523651/files/doc_news/Costco-Wholesale-Corporation-Reports-November-Sales-Results-2026.pdf",
+        "https://www.benzinga.com/markets/options/26/12/64019394/costco-wholesale-could-swing-14-8-billion-after-earnings",
+        "https://www.qddresearch.com/us/cost/"
+      ]
+    },
+    {
+      "rank": 2,
+      "ticker": "PL",
+      "company": "Planet Labs",
+      "timing": "2026-12-10 after market close",
+      "direction_call": "Neutral / No Edge",
+      "direction_score": null,
+      "reversal_risk": null,
+      "disparity": null,
+      "confidence": "Low",
+      "expected_driver": "Backlog conversion and next-quarter revenue",
+      "key_risk_to_call": "Volatile stock and contract timing",
+      "evidence_quality": "Moderate",
+      "pass_agreement": "Three independent passes not established",
+      "method_update_note": "None; persistent lessons inaccessible",
+      "one_sentence_thesis": "Large backlog and contracts support growth, but revenue timing and event volatility prevent a directional edge.",
+      "market_expectation_summary": "Lician cites revenue consensus $104.43 million and EPS -$0.03; company guided $101-105 million revenue.",
+      "upside_case_summary": "Backlog conversion, bookings and outlook exceed expectations.",
+      "downside_case_summary": "Contract timing, backlog or forward outlook disappoints.",
+      "options_or_positioning_summary": "December 9 options-implied move 17.5%, per Lician.",
+      "analyst_revision_summary": "Lician reports EPS consensus down 16.8% over 90 days; EPS bases may differ between providers.",
+      "key_sources": [
+        "https://investors.planet.com/events-and-presentations/default.aspx",
+        "https://lician.com/earnings/pl/preview/2026-12-10",
+        "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/d88d41fd-1584-428e-aac4-1d0fed1e0a79.pdf",
+        "https://investors.planet.com/financials/quarterly-results/default.aspx"
+      ]
+    }
+  ],
+  "screened_exclusions": [
+    {
+      "ticker": "FIZZ",
+      "reason": "Timing inferred from filing history rather than confirmed."
+    },
+    {
+      "ticker": "JOUT",
+      "reason": "Small company; mixed date confirmation and insufficient liquidity assessment."
+    },
+    {
+      "ticker": "RH",
+      "reason": "Schedule not sufficiently verified."
+    },
+    {
+      "ticker": "NX",
+      "reason": "Schedule not sufficiently verified."
+    }
+  ],
+  "research_allocation_view": {
+    "qualified_names": [],
+    "excluded_high_reversal_or_weak_names": [
+      "COST",
+      "PL"
+    ],
+    "allocations": [],
+    "unallocated_percent": 100,
+    "plain_statement": "This is a research prioritization model, not financial advice."
+  },
+  "consensus_method_note": {
+    "passes_completed": false,
+    "disparity": null,
+    "lessons_review": "Persistent memory unavailable; review not completed.",
+    "limitation": "Three fully independent passes not established; numeric consensus and disparity withheld."
+  },
+  "detailed_company_sections": [
+    {
+      "rank": 1,
+      "ticker": "COST",
+      "company": "Costco Wholesale",
+      "timing": "2026-12-10 after market close",
+      "direction_call": "Neutral / No Edge",
+      "direction_score": null,
+      "reversal_risk": null,
+      "disparity": null,
+      "confidence": "Low",
+      "expected_driver": "Membership fee growth and core comparable sales",
+      "key_risk_to_call": "High valuation versus resilient demand",
+      "evidence_quality": "Moderate",
+      "pass_agreement": "Three independent passes not established",
+      "method_update_note": "None; persistent lessons inaccessible",
+      "one_sentence_thesis": "Strong pre-reported sales meet a demanding valuation, leaving the direction uncertain.",
+      "market_expectation_summary": "Kiplinger cites $4.93 EPS and $74.8 billion revenue.",
+      "upside_case_summary": "Membership and core comparable sales sustain growth with resilient margins.",
+      "downside_case_summary": "Membership growth, margins or forward demand disappoint against a premium valuation.",
+      "options_or_positioning_summary": "December 9 options-implied move approximately 3.07%, according to Benzinga.",
+      "analyst_revision_summary": "Recent comparable EPS revision trend not established.",
+      "key_sources": [
+        "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks",
+        "https://s201.q4cdn.com/287523651/files/doc_news/Costco-Wholesale-Corporation-Reports-November-Sales-Results-2026.pdf",
+        "https://www.benzinga.com/markets/options/26/12/64019394/costco-wholesale-could-swing-14-8-billion-after-earnings",
+        "https://www.qddresearch.com/us/cost/"
+      ]
+    },
+    {
+      "rank": 2,
+      "ticker": "PL",
+      "company": "Planet Labs",
+      "timing": "2026-12-10 after market close",
+      "direction_call": "Neutral / No Edge",
+      "direction_score": null,
+      "reversal_risk": null,
+      "disparity": null,
+      "confidence": "Low",
+      "expected_driver": "Backlog conversion and next-quarter revenue",
+      "key_risk_to_call": "Volatile stock and contract timing",
+      "evidence_quality": "Moderate",
+      "pass_agreement": "Three independent passes not established",
+      "method_update_note": "None; persistent lessons inaccessible",
+      "one_sentence_thesis": "Large backlog and contracts support growth, but revenue timing and event volatility prevent a directional edge.",
+      "market_expectation_summary": "Lician cites revenue consensus $104.43 million and EPS -$0.03; company guided $101-105 million revenue.",
+      "upside_case_summary": "Backlog conversion, bookings and outlook exceed expectations.",
+      "downside_case_summary": "Contract timing, backlog or forward outlook disappoints.",
+      "options_or_positioning_summary": "December 9 options-implied move 17.5%, per Lician.",
+      "analyst_revision_summary": "Lician reports EPS consensus down 16.8% over 90 days; EPS bases may differ between providers.",
+      "key_sources": [
+        "https://investors.planet.com/events-and-presentations/default.aspx",
+        "https://lician.com/earnings/pl/preview/2026-12-10",
+        "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/d88d41fd-1584-428e-aac4-1d0fed1e0a79.pdf",
+        "https://investors.planet.com/financials/quarterly-results/default.aspx"
+      ]
+    }
+  ],
+  "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
+}
