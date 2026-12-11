@@ -1,0 +1,65 @@
+{
+  "generation_timestamp": "2026-12-11T18:07:56.174Z",
+  "covered_report_window": {
+    "start": "2026-12-11T16:00:00-05:00",
+    "end": "2026-12-14T09:30:00-05:00",
+    "description": "Friday December 11 after the U.S. regular close through Monday December 14 before the U.S. regular open, Eastern time"
+  },
+  "report_type": "full_ranked_earnings_report",
+  "market_context_summary": "Global equities recently sold off; oil prices and Treasury yields remain relevant, and FTSE Russell reconstitution takes effect after Friday's close.",
+  "companies_reviewed_count": 6,
+  "companies_reviewed_count_definition": "Six distinct potential reporters screened, not in-depth assessments.",
+  "top_setups": {
+    "upward": [],
+    "downward": [],
+    "neutral_or_mixed": []
+  },
+  "ranked_companies": [],
+  "screened_exclusions": [
+    {
+      "ticker": "ZDGE",
+      "reason": "Officially scheduled December 14 at 6:30 a.m. ET, but microcap excluded at the shared-universe screen.",
+      "source": "https://www.morningstar.com/news/accesswire/1548491msn/zedge-to-report-results-for-the-first-fiscal-quarter-of-2027"
+    },
+    {
+      "ticker": "PFX",
+      "reason": "Reported December 11 before open, outside the window.",
+      "source": "https://earningsmoves.com/reported-today/"
+    },
+    {
+      "ticker": "AXR",
+      "reason": "Friday after-close date expected but timing not confirmed; other calendars show unset.",
+      "source": "https://www.earningswhispers.com/calendar/20261211"
+    },
+    {
+      "ticker": "EDSA",
+      "reason": "Friday after-close date expected rather than confirmed.",
+      "source": "https://www.earningswhispers.com/calendar/20261211"
+    },
+    {
+      "ticker": "MSB",
+      "reason": "Friday after-close date expected; conflicting or unset timing elsewhere.",
+      "source": "https://therighttrader.com/earnings-calendar/today"
+    },
+    {
+      "ticker": "DRVN",
+      "reason": "A calendar projects after close but no corroborating company announcement located.",
+      "source": "https://nexqual.com/earnings/calendar%29"
+    }
+  ],
+  "research_allocation_view": {
+    "qualified_names": [],
+    "excluded_high_reversal_or_weak_names": [],
+    "allocations": [],
+    "unallocated_percent": 100,
+    "plain_statement": "This is a research prioritization model, not financial advice."
+  },
+  "consensus_method_note": {
+    "passes_completed": false,
+    "disparity": null,
+    "lessons_review": "Persistent memory unavailable; review not completed.",
+    "limitation": "No ticker passed the shared-universe screen. Three company-specific passes and disparity are not applicable; no consensus scores were calculated."
+  },
+  "detailed_company_sections": [],
+  "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
+}
