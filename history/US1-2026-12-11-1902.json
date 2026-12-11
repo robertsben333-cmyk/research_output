@@ -1,0 +1,60 @@
+{
+  "generation_timestamp": "2026-12-11T18:03:27.299Z",
+  "covered_report_window": {
+    "start": "2026-12-11T16:00:00-05:00",
+    "end": "2026-12-14T09:30:00-05:00",
+    "description": "Friday December 11 after U.S. market close and Monday December 14 before U.S. market open, Eastern time"
+  },
+  "report_type": "full_ranked_earnings_report",
+  "market_context_summary": "Markets were recovering from a global sell-off; oil and Treasury yields remained macro considerations, and FTSE Russell reconstitution takes effect Friday after the close.",
+  "companies_reviewed_count": 5,
+  "companies_reviewed_count_definition": "Five distinct calendar candidates screened for timing and eligibility, not five in-depth company analyses.",
+  "top_setups": {
+    "upward": [],
+    "downward": [],
+    "neutral_or_mixed": []
+  },
+  "ranked_companies": [],
+  "screened_exclusions": [
+    {
+      "ticker": "PFX",
+      "reason": "Reported December 11 at 7:00 a.m. ET, outside the window.",
+      "source": "https://www.globenewswire.com/news-release/2026/12/11/3419842/0/en/phenixfin-corporation-announces-fiscal-year-and-fourth-quarter-2026-financial-results.html"
+    },
+    {
+      "ticker": "ZDGE",
+      "reason": "Earnings call confirmed for December 14 at 11 a.m. ET, but release timing is unconfirmed and calendars conflict.",
+      "source": "https://www.tipranks.com/stocks/zdge/earnings"
+    },
+    {
+      "ticker": "AXR",
+      "reason": "Friday after-close date is expected, not confirmed; other calendars list time unset.",
+      "source": "https://www.earningswhispers.com/calendar/20261211"
+    },
+    {
+      "ticker": "EDSA",
+      "reason": "Friday date and after-close slot are expected or a window, not confirmed.",
+      "source": "https://howmanytradingdays.com/earnings/today"
+    },
+    {
+      "ticker": "MSB",
+      "reason": "Friday after-close date is expected, not confirmed; other calendars list time unset.",
+      "source": "https://therighttrader.com/earnings-calendar/today"
+    }
+  ],
+  "research_allocation_view": {
+    "qualified_names": [],
+    "excluded_high_reversal_or_weak_names": [],
+    "allocations": [],
+    "unallocated_percent": 100,
+    "plain_statement": "This is a research prioritization model, not financial advice."
+  },
+  "consensus_method_note": {
+    "passes_completed": false,
+    "disparity": null,
+    "lessons_review": "Persistent memory unavailable; review not completed.",
+    "limitation": "No ticker passed the shared-universe screen. Three company-specific passes and disparity are not applicable; no consensus scores were calculated."
+  },
+  "detailed_company_sections": [],
+  "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
+}
