@@ -1,91 +1,48 @@
 {
-  "generation_timestamp": "2026-12-17T18:08:55.094Z",
+  "generation_timestamp": "2026-12-18T18:02:52.700Z",
   "covered_report_window": {
-    "start": "2026-12-17T16:00:00-05:00",
-    "end": "2026-12-18T09:30:00-05:00",
-    "description": "December 17 after close and December 18 before open"
+    "start": "2026-12-18T16:00:00-05:00",
+    "end": "2026-12-21T09:30:00-05:00",
+    "description": "Friday December 18 after US market close through Monday December 21 before US market open"
   },
-  "report_type": "incomplete_ranked_earnings_report",
-  "completion_status": "incomplete",
-  "market_context_summary": "AI demand supports memory companies, while the recent Federal Reserve rate increase and volatile technology stocks complicate earnings reactions.",
-  "companies_reviewed_count": 8,
-  "companies_reviewed_count_definition": "Eight noteworthy companies screened, not full independent-pass analyses.",
+  "report_type": "ranked_earnings_report",
+  "completion_status": "no_qualified_companies",
+  "market_context_summary": "Quarterly stock and index options and futures expiration may affect Friday closing flows.",
+  "companies_reviewed_count": 4,
+  "companies_reviewed_count_definition": "Four identified calendar candidates screened for timing; no full company research passes performed.",
   "top_setups": {
     "upward": [],
     "downward": []
   },
   "ranked_companies": [],
-  "watchlist": [
+  "excluded_companies": [
     {
-      "ticker": "MU",
-      "timing": "2026-12-17 after close",
-      "key_metric": "Next-quarter revenue and memory gross-margin guidance",
+      "ticker": "BIRK",
+      "reason": "Already reported December 10; stale calendar entry.",
       "sources": [
-        "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/",
-        "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning"
+        "https://www.birkenstock-holding.com/media/document/bd69f0f8-5bfd-41dd-b150-c5332e13afe4/assets/BIRK_Earnings_Release_6-K_Q4_26.pdf?disposition=inline"
       ]
     },
     {
-      "ticker": "NKE",
-      "timing": "2026-12-17 after close",
-      "key_metric": "Greater China sales trajectory and fiscal 2027 outlook",
+      "ticker": "RFIL",
+      "reason": "Company states Monday December 21 after close, outside the window; also microcap.",
       "sources": [
-        "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call",
-        "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000193/0000320187-26-000193.pdf"
+        "https://markets.financialcontent.com/prnews/article/accwirecq-2026-12-8-rf-industries-to-report-fourth-quarter-and-fiscal-year-2026-financial-results-on-december-21"
       ]
     },
     {
-      "ticker": "BB",
-      "timing": "2026-12-17 after close; conflicting timing source",
-      "key_metric": "QNX revenue and outlook",
+      "ticker": "EBF",
+      "reason": "Monday before-open timing is estimated from past schedules, not confirmed; calendar call information conflicts.",
       "sources": [
-        "https://www.earningswhispers.com/calendar/20261217",
-        "https://www.marketbeat.com/instant-alerts/upcoming-blackberry-bb-expected-to-announce-earnings-on-thursday-2026-12-10/",
-        "https://www.zacks.com/stock/news/3045071/blackberry-ahead-of-q3-earnings-how-to-approach-the-stock?cid=CS-TRADINGVIEW-FT-analyst_blog%7Cmost_popular_stocks-3045071"
+        "https://www.marketbeat.com/stocks/NYSE/EBF/earnings/"
       ]
     },
     {
-      "ticker": "AVO",
-      "timing": "2026-12-17 after close",
-      "key_metric": "Fourth-quarter adjusted EBITDA",
+      "ticker": "UROY",
+      "reason": "Calendar and reported earnings date conflict; event unconfirmed.",
       "sources": [
-        "https://www.globenewswire.com/news-release/2026/12/03/3414654/0/en/mission-produce-to-release-fiscal-fourth-quarter-and-full-year-2026-financial-results-on-thursday-december-17-2026.html",
-        "https://rss.globenewswire.com/news-release/2026/09/08/3358114/0/en/mission-produce-announces-fiscal-2026-third-quarter-financial-results.html"
-      ]
-    },
-    {
-      "ticker": "SCHL",
-      "timing": "2026-12-17 16:00 ET",
-      "key_metric": "Book fair revenue and profit",
-      "sources": [
-        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-corporation-announces-date-for--second-quarter-fiscal.html",
-        "https://scholasticcorporation.gcs-web.com/news-releases/news-release-details/scholastic-reports-fiscal-2027-first-quarter-results"
-      ]
-    },
-    {
-      "ticker": "CCL",
-      "timing": "2026-12-18 before open",
-      "key_metric": "2027 net yield guidance",
-      "sources": [
-        "https://www.investing.com/news/earnings/carnival-earnings-on-deck-all-eyes-on-2027-guidance-amid-demand-rebound-93CH-5092964",
-        "https://www.carnivalcorp.com/wp-content/uploads/2026/03/2026-3Q-Earnings-Release-Final-Draft.pdf"
-      ]
-    },
-    {
-      "ticker": "DRI",
-      "timing": "2026-12-18 before open",
-      "key_metric": "Same-restaurant sales and traffic",
-      "sources": [
-        "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-release-fiscal-2027-second-quarter-results",
-        "https://investor.darden.com/news/news-details/2026/Darden-Restaurants-Reports-Fiscal-2027-First-Quarter-Results-Declares-Quarterly-Dividend-and-Reaffirms-Fiscal-2027-Outlook/default.aspx"
-      ]
-    },
-    {
-      "ticker": "WGO",
-      "timing": "2026-12-18 before open",
-      "key_metric": "Dealer inventory and retail demand",
-      "sources": [
-        "https://winnebago.gcs-web.com/news-releases/"
+        "https://nexqual.com/earnings/calendar%29",
+        "https://investingdata.com/stocks/uroy"
       ]
     }
   ],
@@ -93,14 +50,14 @@
     "qualified_names": [],
     "allocations": [],
     "unallocated_percent": 100,
-    "reason": "Independent three-pass consensus and reversal-risk assessments not completed.",
+    "reason": "No qualifying companies; reversal risk not assessed.",
     "plain_statement": "This is a research prioritization model, not financial advice."
   },
   "consensus_method_note": {
     "passes_completed": false,
     "disparity": null,
-    "limitation": "Independent passes not completed; no numeric scores or agreement claimed.",
-    "lessons_review": "Persistent memory connector unavailable; no method change claimed."
+    "limitation": "No qualified universe, so independent passes, averages and disparity not computed.",
+    "lessons_review": "Persistent memory unavailable; prior lessons not reviewed and no method change claimed."
   },
   "detailed_company_sections": [],
   "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
