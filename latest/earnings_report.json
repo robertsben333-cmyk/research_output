@@ -1,5 +1,5 @@
 {
-  "generation_timestamp": "2026-12-18T18:02:52.700Z",
+  "generation_timestamp": "2026-12-18T18:08:06.603Z",
   "covered_report_window": {
     "start": "2026-12-18T16:00:00-05:00",
     "end": "2026-12-21T09:30:00-05:00",
@@ -7,9 +7,9 @@
   },
   "report_type": "ranked_earnings_report",
   "completion_status": "no_qualified_companies",
-  "market_context_summary": "Quarterly stock and index options and futures expiration may affect Friday closing flows.",
+  "market_context_summary": "December 18 is quarterly expiration for stock and index options and futures, which may affect closing flows.",
   "companies_reviewed_count": 4,
-  "companies_reviewed_count_definition": "Four identified calendar candidates screened for timing; no full company research passes performed.",
+  "companies_reviewed_count_definition": "Four individually identified calendar candidates screened for timing; none qualified for analytical passes.",
   "top_setups": {
     "upward": [],
     "downward": []
@@ -18,31 +18,33 @@
   "excluded_companies": [
     {
       "ticker": "BIRK",
-      "reason": "Already reported December 10; stale calendar entry.",
+      "reason": "A stale calendar lists December 21; the company already reported fiscal fourth quarter and annual results December 10.",
       "sources": [
+        "https://www.earningswhispers.com/calendar/20261221",
         "https://www.birkenstock-holding.com/media/document/bd69f0f8-5bfd-41dd-b150-c5332e13afe4/assets/BIRK_Earnings_Release_6-K_Q4_26.pdf?disposition=inline"
       ]
     },
     {
+      "ticker": "EBF",
+      "reason": "December 21 and before-open timing are estimated, and other sources disagree on timing.",
+      "sources": [
+        "https://www.marketbeat.com/earnings/reports/2026-12-21-ennis-inc-stock/",
+        "https://veritasdata.dev/company/EBF/"
+      ]
+    },
+    {
+      "ticker": "OPTT",
+      "reason": "December 18 after-close date is an expected wider window inferred from filing history and is unconfirmed; competing calendar assigns an unconfirmed December 21 date.",
+      "sources": [
+        "https://howmanytradingdays.com/earnings/optt",
+        "https://raspberrytrades.com/earnings-this-week"
+      ]
+    },
+    {
       "ticker": "RFIL",
-      "reason": "Company states Monday December 21 after close, outside the window; also microcap.",
+      "reason": "Company announcement schedules Monday December 21 after close, outside this window.",
       "sources": [
         "https://markets.financialcontent.com/prnews/article/accwirecq-2026-12-8-rf-industries-to-report-fourth-quarter-and-fiscal-year-2026-financial-results-on-december-21"
-      ]
-    },
-    {
-      "ticker": "EBF",
-      "reason": "Monday before-open timing is estimated from past schedules, not confirmed; calendar call information conflicts.",
-      "sources": [
-        "https://www.marketbeat.com/stocks/NYSE/EBF/earnings/"
-      ]
-    },
-    {
-      "ticker": "UROY",
-      "reason": "Calendar and reported earnings date conflict; event unconfirmed.",
-      "sources": [
-        "https://nexqual.com/earnings/calendar%29",
-        "https://investingdata.com/stocks/uroy"
       ]
     }
   ],
@@ -50,13 +52,13 @@
     "qualified_names": [],
     "allocations": [],
     "unallocated_percent": 100,
-    "reason": "No qualifying companies; reversal risk not assessed.",
+    "reason": "No qualified companies. No reversal risk was calculated.",
     "plain_statement": "This is a research prioritization model, not financial advice."
   },
   "consensus_method_note": {
     "passes_completed": false,
     "disparity": null,
-    "limitation": "No qualified universe, so independent passes, averages and disparity not computed.",
+    "limitation": "No qualified universe, so three independent analyses, averages and disparity were not computed.",
     "lessons_review": "Persistent memory unavailable; prior lessons not reviewed and no method change claimed."
   },
   "detailed_company_sections": [],
