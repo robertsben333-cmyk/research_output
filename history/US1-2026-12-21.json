@@ -1,0 +1,73 @@
+{
+  "generation_timestamp": "2026-12-21T18:02:00Z",
+  "covered_report_window": {
+    "start": "2026-12-21T16:00:00-05:00",
+    "end": "2026-12-22T09:30:00-05:00",
+    "description": "Monday December 21 after the U.S. close and Tuesday December 22 before the U.S. open"
+  },
+  "report_type": "ranked_earnings_report",
+  "completion_status": "partial_independent_passes_unverified",
+  "market_context_summary": "Holiday-shortened week; consumer confidence Tuesday and PCE Wednesday; Christmas Eve early close and Christmas Day closure.",
+  "companies_reviewed_count": 4,
+  "companies_reviewed_count_definition": "Four identified relevant or calendar-listed names screened: PAYX, RFIL, ENGN, KBH.",
+  "top_setups": {
+    "upward": [],
+    "downward": []
+  },
+  "ranked_companies": [],
+  "provisional_company": {
+    "ticker": "PAYX",
+    "company": "Paychex",
+    "timing": "2026-12-22 before market open",
+    "direction_call": "Neutral / No Edge (provisional)",
+    "direction_score": null,
+    "reversal_risk": null,
+    "disparity": null,
+    "confidence": "Low",
+    "expected_driver": "Management Solutions growth and full-year outlook",
+    "key_risk_to_call": "Better growth or weaker outlook may drive a material move",
+    "evidence_quality": "Moderate",
+    "one_sentence_thesis": "Slower Management Solutions growth competes with stronger PEO growth and an already reduced growth bar.",
+    "market_expectation_summary": "EPS approximately $1.28-$1.29 and revenue approximately $1.62 billion; estimates vary by provider.",
+    "upside_case_summary": "Stronger Management Solutions growth and reaffirmed or improved full-year outlook.",
+    "downside_case_summary": "Weak management services growth, margin pressure or reduced outlook.",
+    "options_or_positioning_summary": "A third-party source reports approximately 8% implied move; unverified against a current options chain.",
+    "analyst_revision_summary": "MarketScreener says annual earnings estimates fell in the preceding three months; exact revision not established.",
+    "key_sources": [
+      "https://www.sec.gov/Archives/edgar/data/723531/000072353126000004/payx-ex99_1.htm",
+      "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026",
+      "https://levelsledger.com/earnings-this-week",
+      "https://earnings-watcher.com/wiki/earnings-implied-moves-2026-12-21",
+      "https://uk.marketscreener.com/news/analysts-expect-paychex-s-operating-profit-to-stall-as-revenue-keeps-growing-ce7850d2d080f027"
+    ]
+  },
+  "excluded_companies": [
+    {
+      "ticker": "RFIL",
+      "reason": "Company confirms after close December 21, but approximately $95 million market capitalization makes it a microcap."
+    },
+    {
+      "ticker": "ENGN",
+      "reason": "Calendar-listed before open December 22, but approximately $134 million market capitalization and timing confirmation insufficient."
+    },
+    {
+      "ticker": "KBH",
+      "reason": "December 22 after close falls outside the window."
+    }
+  ],
+  "research_allocation_view": {
+    "qualified_names": [],
+    "allocations": [],
+    "unallocated_percent": 100,
+    "reason": "No verified three-pass consensus; provisional neutral call does not qualify.",
+    "plain_statement": "This is a research prioritization model, not financial advice."
+  },
+  "consensus_method_note": {
+    "passes_completed": false,
+    "disparity": null,
+    "limitation": "Three independent passes not verified; no numerical consensus or disparity calculated.",
+    "lessons_review": "Persistent memory unavailable; previous lessons not reviewed and no method change claimed."
+  },
+  "detailed_company_sections": [],
+  "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
+}
