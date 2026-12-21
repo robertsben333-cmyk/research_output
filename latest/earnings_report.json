@@ -1,5 +1,5 @@
 {
-  "generation_timestamp": "2026-12-21T18:02:00Z",
+  "generation_timestamp": "2026-12-21T18:07:55Z",
   "covered_report_window": {
     "start": "2026-12-21T16:00:00-05:00",
     "end": "2026-12-22T09:30:00-05:00",
@@ -8,8 +8,8 @@
   "report_type": "ranked_earnings_report",
   "completion_status": "partial_independent_passes_unverified",
   "market_context_summary": "Holiday-shortened week; consumer confidence Tuesday and PCE Wednesday; Christmas Eve early close and Christmas Day closure.",
-  "companies_reviewed_count": 4,
-  "companies_reviewed_count_definition": "Four identified relevant or calendar-listed names screened: PAYX, RFIL, ENGN, KBH.",
+  "companies_reviewed_count": 7,
+  "companies_reviewed_count_definition": "Seven companies screened: PAYX, RFIL, DRVN, VZLA, GSHD, EBF, KBH.",
   "top_setups": {
     "upward": [],
     "downward": []
@@ -28,31 +28,43 @@
     "key_risk_to_call": "Better growth or weaker outlook may drive a material move",
     "evidence_quality": "Moderate",
     "one_sentence_thesis": "Slower Management Solutions growth competes with stronger PEO growth and an already reduced growth bar.",
-    "market_expectation_summary": "EPS approximately $1.28-$1.29 and revenue approximately $1.62 billion; estimates vary by provider.",
+    "market_expectation_summary": "Adjusted EPS approximately $1.27-$1.29 and revenue approximately $1.60-$1.62 billion across sources.",
     "upside_case_summary": "Stronger Management Solutions growth and reaffirmed or improved full-year outlook.",
     "downside_case_summary": "Weak management services growth, margin pressure or reduced outlook.",
     "options_or_positioning_summary": "A third-party source reports approximately 8% implied move; unverified against a current options chain.",
     "analyst_revision_summary": "MarketScreener says annual earnings estimates fell in the preceding three months; exact revision not established.",
     "key_sources": [
-      "https://www.sec.gov/Archives/edgar/data/723531/000072353126000004/payx-ex99_1.htm",
-      "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026",
-      "https://levelsledger.com/earnings-this-week",
+      "https://www.nasdaq.com/articles/payx-gears-report-q2-earnings-heres-what-investors-should-know",
+      "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64282008/paychex-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call-6",
+      "https://investor.paychex.com/sec-filings/all-sec-filings/content/0000723531-26-000004/0000723531-26-000004.pdf",
       "https://earnings-watcher.com/wiki/earnings-implied-moves-2026-12-21",
-      "https://uk.marketscreener.com/news/analysts-expect-paychex-s-operating-profit-to-stall-as-revenue-keeps-growing-ce7850d2d080f027"
+      "https://ca.marketscreener.com/news/analysts-expect-paychex-s-operating-profit-to-stall-as-revenue-keeps-growing-ce7850d2d080f027"
     ]
   },
   "excluded_companies": [
     {
       "ticker": "RFIL",
-      "reason": "Company confirms after close December 21, but approximately $95 million market capitalization makes it a microcap."
+      "reason": "Confirmed after close December 21, but microcap."
     },
     {
-      "ticker": "ENGN",
-      "reason": "Calendar-listed before open December 22, but approximately $134 million market capitalization and timing confirmation insufficient."
+      "ticker": "DRVN",
+      "reason": "Single lower-confidence calendar listing; official session not independently verified."
+    },
+    {
+      "ticker": "VZLA",
+      "reason": "Single lower-confidence calendar listing; official session not independently verified."
+    },
+    {
+      "ticker": "GSHD",
+      "reason": "Single lower-confidence calendar listing; official session not independently verified."
+    },
+    {
+      "ticker": "EBF",
+      "reason": "December 21 timing conflicting or before open, outside window."
     },
     {
       "ticker": "KBH",
-      "reason": "December 22 after close falls outside the window."
+      "reason": "December 22 after close is outside window."
     }
   ],
   "research_allocation_view": {
@@ -66,7 +78,7 @@
     "passes_completed": false,
     "disparity": null,
     "limitation": "Three independent passes not verified; no numerical consensus or disparity calculated.",
-    "lessons_review": "Persistent memory unavailable; previous lessons not reviewed and no method change claimed."
+    "lessons_review": "Persistent memory unavailable; prior lessons could not be reviewed. No method change claimed."
   },
   "detailed_company_sections": [],
   "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
