@@ -1,83 +1,58 @@
 {
-  "generation_timestamp": "2026-12-21T18:07:55Z",
+  "generation_timestamp": "2026-12-22T18:03:05.956Z",
   "covered_report_window": {
-    "start": "2026-12-21T16:00:00-05:00",
-    "end": "2026-12-22T09:30:00-05:00",
-    "description": "Monday December 21 after the U.S. close and Tuesday December 22 before the U.S. open"
+    "start": "2026-12-22T16:00:00-05:00",
+    "end": "2026-12-23T09:30:00-05:00",
+    "description": "Tuesday December 22 after U.S. close and Wednesday December 23 before U.S. open"
   },
   "report_type": "ranked_earnings_report",
   "completion_status": "partial_independent_passes_unverified",
-  "market_context_summary": "Holiday-shortened week; consumer confidence Tuesday and PCE Wednesday; Christmas Eve early close and Christmas Day closure.",
-  "companies_reviewed_count": 7,
-  "companies_reviewed_count_definition": "Seven companies screened: PAYX, RFIL, DRVN, VZLA, GSHD, EBF, KBH.",
+  "market_context_summary": "November PCE and other economic releases are scheduled Wednesday; holiday-shortened week.",
+  "companies_reviewed_count": 1,
+  "companies_reviewed_count_definition": "One qualified company reviewed in detail; other listings screened for timing and eligibility.",
   "top_setups": {
     "upward": [],
     "downward": []
   },
   "ranked_companies": [],
   "provisional_company": {
-    "ticker": "PAYX",
-    "company": "Paychex",
-    "timing": "2026-12-22 before market open",
+    "ticker": "KBH",
+    "company": "KB Home",
+    "timing": "2026-12-22 after market close",
     "direction_call": "Neutral / No Edge (provisional)",
     "direction_score": null,
     "reversal_risk": null,
     "disparity": null,
     "confidence": "Low",
-    "expected_driver": "Management Solutions growth and full-year outlook",
-    "key_risk_to_call": "Better growth or weaker outlook may drive a material move",
+    "expected_driver": "2027 housing gross-margin outlook and incentives",
+    "key_risk_to_call": "Margins or order trends could surprise in either direction",
     "evidence_quality": "Moderate",
-    "one_sentence_thesis": "Slower Management Solutions growth competes with stronger PEO growth and an already reduced growth bar.",
-    "market_expectation_summary": "Adjusted EPS approximately $1.27-$1.29 and revenue approximately $1.60-$1.62 billion across sources.",
-    "upside_case_summary": "Stronger Management Solutions growth and reaffirmed or improved full-year outlook.",
-    "downside_case_summary": "Weak management services growth, margin pressure or reduced outlook.",
-    "options_or_positioning_summary": "A third-party source reports approximately 8% implied move; unverified against a current options chain.",
-    "analyst_revision_summary": "MarketScreener says annual earnings estimates fell in the preceding three months; exact revision not established.",
+    "one_sentence_thesis": "Margin and affordability pressure are counterbalanced by a depressed share price and low expectations.",
+    "market_expectation_summary": "Approximately $1.19-$1.22 EPS and $1.55-$1.56 billion revenue across sources.",
+    "upside_case_summary": "Gross margin and orders prove resilient and 2027 outlook beats reduced expectations.",
+    "downside_case_summary": "Incentives and weak orders drive further margin compression or weak outlook.",
+    "options_or_positioning_summary": "Third-party sources report approximately 11.2%-12.8% implied move; methodology and observation time differ and live quotes unverified.",
+    "analyst_revision_summary": "Barclays downgraded on December 10 and cut its target from $49 to $43; current quantitative consensus estimate revision unavailable.",
     "key_sources": [
-      "https://www.nasdaq.com/articles/payx-gears-report-q2-earnings-heres-what-investors-should-know",
-      "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64282008/paychex-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call-6",
-      "https://investor.paychex.com/sec-filings/all-sec-filings/content/0000723531-26-000004/0000723531-26-000004.pdf",
+      "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx",
+      "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-THIRD-QUARTER-RESULTS/default.aspx",
+      "https://uk.investing.com/news/stock-market-news/kb-home-earnings-in-focus-can-margins-hold-amid-rate-pressure-93CH-5049066",
+      "https://www.investing.com/news/stock-market-news/barclays-cuts-kb-home-rating-cites-waning-catalysts-and-margin-risks-5080032",
       "https://earnings-watcher.com/wiki/earnings-implied-moves-2026-12-21",
-      "https://ca.marketscreener.com/news/analysts-expect-paychex-s-operating-profit-to-stall-as-revenue-keeps-growing-ce7850d2d080f027"
+      "https://lician.com/earnings/kbh/preview/2026-12-22"
     ]
   },
-  "excluded_companies": [
-    {
-      "ticker": "RFIL",
-      "reason": "Confirmed after close December 21, but microcap."
-    },
-    {
-      "ticker": "DRVN",
-      "reason": "Single lower-confidence calendar listing; official session not independently verified."
-    },
-    {
-      "ticker": "VZLA",
-      "reason": "Single lower-confidence calendar listing; official session not independently verified."
-    },
-    {
-      "ticker": "GSHD",
-      "reason": "Single lower-confidence calendar listing; official session not independently verified."
-    },
-    {
-      "ticker": "EBF",
-      "reason": "December 21 timing conflicting or before open, outside window."
-    },
-    {
-      "ticker": "KBH",
-      "reason": "December 22 after close is outside window."
-    }
-  ],
   "research_allocation_view": {
     "qualified_names": [],
     "allocations": [],
     "unallocated_percent": 100,
-    "reason": "No verified three-pass consensus; provisional neutral call does not qualify.",
+    "reason": "No verified independent three-pass consensus and no proven directional edge.",
     "plain_statement": "This is a research prioritization model, not financial advice."
   },
   "consensus_method_note": {
     "passes_completed": false,
     "disparity": null,
-    "limitation": "Three independent passes not verified; no numerical consensus or disparity calculated.",
+    "limitation": "Three independent research passes not verified; no consensus, numerical score or disparity calculated.",
     "lessons_review": "Persistent memory unavailable; prior lessons could not be reviewed. No method change claimed."
   },
   "detailed_company_sections": [],
