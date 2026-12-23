@@ -1,0 +1,61 @@
+{
+  "generation_timestamp": "2026-12-23T18:07:52Z",
+  "covered_report_window": {
+    "start": "2026-12-23T16:00:00-05:00",
+    "end": "2026-12-24T09:30:00-05:00",
+    "description": "December 23 after the U.S. close and December 24 before the U.S. open"
+  },
+  "report_type": "ranked_earnings_report",
+  "completion_status": "completed_empty_qualified_universe",
+  "market_context_summary": "December 24 equities close at 1 p.m. ET; December 25 closed. Elevated inflation and Treasury yields are market risks.",
+  "companies_reviewed_count": 0,
+  "companies_reviewed_count_definition": "Number qualifying for detailed three-pass analysis; calendar candidates were screened.",
+  "top_setups": {
+    "upward": [],
+    "downward": []
+  },
+  "ranked_companies": [],
+  "screening_notes": [
+    {
+      "ticker": "BLIN",
+      "reason": "Company confirmed December 23 after-close release, but market capitalization approximately $7.6 million; excluded as microcap.",
+      "sources": [
+        "https://www.digitaljournal.com/pr/news/access-newswire/bridgeline-report-financial-results-fourth-160845656.html",
+        "https://www.stocktitan.net/overview/BLIN/"
+      ]
+    },
+    {
+      "ticker": "IMMR",
+      "reason": "One calendar lists a December 24 expected event, but the company already reported its October quarter December 14; timing unsupported.",
+      "sources": [
+        "https://marketcaparena.com/earnings",
+        "https://www.stocktitan.net/overview/IMMR/"
+      ]
+    },
+    {
+      "ticker": "MODV",
+      "reason": "Calendar listing unsupported and stale; company emerged from Chapter 11 privately owned.",
+      "sources": [
+        "https://tapeboard.com/earnings-calendar",
+        "https://remitwright.com/blog/modivcare-after-chapter-11-what-changed-for-providers/"
+      ]
+    }
+  ],
+  "research_allocation_view": {
+    "qualified_names": [],
+    "allocations": [],
+    "unallocated_percent": 100,
+    "excluded_for_reversal_risk": [],
+    "reason": "No names qualified for scoring.",
+    "plain_statement": "This is a research prioritization model, not financial advice."
+  },
+  "consensus_method_note": {
+    "passes_completed": false,
+    "qualified_universe_count": 0,
+    "disparity": null,
+    "limitation": "No qualified names, so independent passes and consensus averages are not applicable.",
+    "lessons_review": "Persistent memory unavailable; past lessons could not be reviewed. No method change claimed."
+  },
+  "detailed_company_sections": [],
+  "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
+}
