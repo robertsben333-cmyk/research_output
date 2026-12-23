@@ -1,59 +1,51 @@
 {
-  "generation_timestamp": "2026-12-22T18:03:05.956Z",
+  "generation_timestamp": "2026-12-23T18:02:56.995Z",
   "covered_report_window": {
-    "start": "2026-12-22T16:00:00-05:00",
-    "end": "2026-12-23T09:30:00-05:00",
-    "description": "Tuesday December 22 after U.S. close and Wednesday December 23 before U.S. open"
+    "start": "2026-12-23T16:00:00-05:00",
+    "end": "2026-12-24T09:30:00-05:00",
+    "description": "Wednesday December 23 after the U.S. close and Thursday December 24 before the U.S. open"
   },
   "report_type": "ranked_earnings_report",
-  "completion_status": "partial_independent_passes_unverified",
-  "market_context_summary": "November PCE and other economic releases are scheduled Wednesday; holiday-shortened week.",
-  "companies_reviewed_count": 1,
-  "companies_reviewed_count_definition": "One qualified company reviewed in detail; other listings screened for timing and eligibility.",
+  "completion_status": "completed_empty_qualified_universe",
+  "market_context_summary": "Christmas Eve U.S. equity close at 1 p.m. ET; Christmas Day market closed. Inflation and yields remain market risks.",
+  "companies_reviewed_count": 0,
+  "companies_reviewed_count_definition": "Zero companies qualified for detailed review; calendar listings were screened.",
   "top_setups": {
     "upward": [],
     "downward": []
   },
   "ranked_companies": [],
-  "provisional_company": {
-    "ticker": "KBH",
-    "company": "KB Home",
-    "timing": "2026-12-22 after market close",
-    "direction_call": "Neutral / No Edge (provisional)",
-    "direction_score": null,
-    "reversal_risk": null,
-    "disparity": null,
-    "confidence": "Low",
-    "expected_driver": "2027 housing gross-margin outlook and incentives",
-    "key_risk_to_call": "Margins or order trends could surprise in either direction",
-    "evidence_quality": "Moderate",
-    "one_sentence_thesis": "Margin and affordability pressure are counterbalanced by a depressed share price and low expectations.",
-    "market_expectation_summary": "Approximately $1.19-$1.22 EPS and $1.55-$1.56 billion revenue across sources.",
-    "upside_case_summary": "Gross margin and orders prove resilient and 2027 outlook beats reduced expectations.",
-    "downside_case_summary": "Incentives and weak orders drive further margin compression or weak outlook.",
-    "options_or_positioning_summary": "Third-party sources report approximately 11.2%-12.8% implied move; methodology and observation time differ and live quotes unverified.",
-    "analyst_revision_summary": "Barclays downgraded on December 10 and cut its target from $49 to $43; current quantitative consensus estimate revision unavailable.",
-    "key_sources": [
-      "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx",
-      "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-THIRD-QUARTER-RESULTS/default.aspx",
-      "https://uk.investing.com/news/stock-market-news/kb-home-earnings-in-focus-can-margins-hold-amid-rate-pressure-93CH-5049066",
-      "https://www.investing.com/news/stock-market-news/barclays-cuts-kb-home-rating-cites-waning-catalysts-and-margin-risks-5080032",
-      "https://earnings-watcher.com/wiki/earnings-implied-moves-2026-12-21",
-      "https://lician.com/earnings/kbh/preview/2026-12-22"
-    ]
-  },
+  "screening_notes": [
+    {
+      "ticker": "BLIN",
+      "reason": "Calendar lists after close December 23, but approximately $7 million market capitalization; excluded as microcap.",
+      "source": "https://therighttrader.com/earnings-calendar/today"
+    },
+    {
+      "ticker": "HUBG",
+      "reason": "Calendar lists December 24 but does not specify before-open versus after-close; excluded for unconfirmed timing.",
+      "source": "https://www.atlas-stocks.com/calendar/earnings"
+    },
+    {
+      "ticker": "AFB",
+      "reason": "Calendar lists December 24 before open; closed-end fund rather than operating company, and other calendars conflict.",
+      "source": "https://tapeboard.com/earnings-calendar"
+    }
+  ],
   "research_allocation_view": {
     "qualified_names": [],
     "allocations": [],
     "unallocated_percent": 100,
-    "reason": "No verified independent three-pass consensus and no proven directional edge.",
+    "excluded_for_reversal_risk": [],
+    "reason": "No names qualified for scoring.",
     "plain_statement": "This is a research prioritization model, not financial advice."
   },
   "consensus_method_note": {
     "passes_completed": false,
+    "qualified_universe_count": 0,
     "disparity": null,
-    "limitation": "Three independent research passes not verified; no consensus, numerical score or disparity calculated.",
-    "lessons_review": "Persistent memory unavailable; prior lessons could not be reviewed. No method change claimed."
+    "limitation": "No qualified names, so independent passes and consensus averages are not applicable.",
+    "lessons_review": "Persistent memory unavailable; past lessons could not be reviewed. No method change claimed."
   },
   "detailed_company_sections": [],
   "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
