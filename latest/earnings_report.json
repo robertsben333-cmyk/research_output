@@ -1,15 +1,15 @@
 {
-  "generation_timestamp": "2026-12-23T18:02:56.995Z",
+  "generation_timestamp": "2026-12-23T18:07:52Z",
   "covered_report_window": {
     "start": "2026-12-23T16:00:00-05:00",
     "end": "2026-12-24T09:30:00-05:00",
-    "description": "Wednesday December 23 after the U.S. close and Thursday December 24 before the U.S. open"
+    "description": "December 23 after the U.S. close and December 24 before the U.S. open"
   },
   "report_type": "ranked_earnings_report",
   "completion_status": "completed_empty_qualified_universe",
-  "market_context_summary": "Christmas Eve U.S. equity close at 1 p.m. ET; Christmas Day market closed. Inflation and yields remain market risks.",
+  "market_context_summary": "December 24 equities close at 1 p.m. ET; December 25 closed. Elevated inflation and Treasury yields are market risks.",
   "companies_reviewed_count": 0,
-  "companies_reviewed_count_definition": "Zero companies qualified for detailed review; calendar listings were screened.",
+  "companies_reviewed_count_definition": "Number qualifying for detailed three-pass analysis; calendar candidates were screened.",
   "top_setups": {
     "upward": [],
     "downward": []
@@ -18,18 +18,27 @@
   "screening_notes": [
     {
       "ticker": "BLIN",
-      "reason": "Calendar lists after close December 23, but approximately $7 million market capitalization; excluded as microcap.",
-      "source": "https://therighttrader.com/earnings-calendar/today"
+      "reason": "Company confirmed December 23 after-close release, but market capitalization approximately $7.6 million; excluded as microcap.",
+      "sources": [
+        "https://www.digitaljournal.com/pr/news/access-newswire/bridgeline-report-financial-results-fourth-160845656.html",
+        "https://www.stocktitan.net/overview/BLIN/"
+      ]
     },
     {
-      "ticker": "HUBG",
-      "reason": "Calendar lists December 24 but does not specify before-open versus after-close; excluded for unconfirmed timing.",
-      "source": "https://www.atlas-stocks.com/calendar/earnings"
+      "ticker": "IMMR",
+      "reason": "One calendar lists a December 24 expected event, but the company already reported its October quarter December 14; timing unsupported.",
+      "sources": [
+        "https://marketcaparena.com/earnings",
+        "https://www.stocktitan.net/overview/IMMR/"
+      ]
     },
     {
-      "ticker": "AFB",
-      "reason": "Calendar lists December 24 before open; closed-end fund rather than operating company, and other calendars conflict.",
-      "source": "https://tapeboard.com/earnings-calendar"
+      "ticker": "MODV",
+      "reason": "Calendar listing unsupported and stale; company emerged from Chapter 11 privately owned.",
+      "sources": [
+        "https://tapeboard.com/earnings-calendar",
+        "https://remitwright.com/blog/modivcare-after-chapter-11-what-changed-for-providers/"
+      ]
     }
   ],
   "research_allocation_view": {
