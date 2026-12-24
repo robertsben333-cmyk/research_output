@@ -1,15 +1,15 @@
 {
-  "generation_timestamp": "2026-12-23T18:07:52Z",
+  "generation_timestamp": "2026-12-24T18:02:47.915Z",
   "covered_report_window": {
-    "start": "2026-12-23T16:00:00-05:00",
-    "end": "2026-12-24T09:30:00-05:00",
-    "description": "December 23 after the U.S. close and December 24 before the U.S. open"
+    "start": "2026-12-24T13:00:00-05:00",
+    "end": "2026-12-28T09:30:00-05:00",
+    "description": "After the early U.S. close Thursday December 24 through before the next U.S. open Monday December 28, 2026"
   },
   "report_type": "ranked_earnings_report",
   "completion_status": "completed_empty_qualified_universe",
-  "market_context_summary": "December 24 equities close at 1 p.m. ET; December 25 closed. Elevated inflation and Treasury yields are market risks.",
+  "market_context_summary": "NYSE closes at 1 p.m. ET December 24 and is closed December 25; next regular open December 28. Holiday liquidity and elevated inflation and yields complicate price reactions.",
   "companies_reviewed_count": 0,
-  "companies_reviewed_count_definition": "Number qualifying for detailed three-pass analysis; calendar candidates were screened.",
+  "companies_reviewed_count_definition": "Number qualifying for detailed three-pass scoring; multiple calendar candidates screened.",
   "top_setups": {
     "upward": [],
     "downward": []
@@ -17,27 +17,33 @@
   "ranked_companies": [],
   "screening_notes": [
     {
-      "ticker": "BLIN",
-      "reason": "Company confirmed December 23 after-close release, but market capitalization approximately $7.6 million; excluded as microcap.",
+      "ticker": "ENGN",
+      "reason": "December 28 date and premarket time are estimated and not company-confirmed; calendars conflict.",
       "sources": [
-        "https://www.digitaljournal.com/pr/news/access-newswire/bridgeline-report-financial-results-fourth-160845656.html",
-        "https://www.stocktitan.net/overview/BLIN/"
+        "https://www.marketbeat.com/stocks/NASDAQ/ENGN/earnings/",
+        "https://www.atlas-stocks.com/calendar/earnings/ENGN"
       ]
     },
     {
-      "ticker": "IMMR",
-      "reason": "One calendar lists a December 24 expected event, but the company already reported its October quarter December 14; timing unsupported.",
+      "ticker": "HUBG",
+      "reason": "December 24 date estimated and time unannounced.",
       "sources": [
-        "https://marketcaparena.com/earnings",
-        "https://www.stocktitan.net/overview/IMMR/"
+        "https://therighttrader.com/earnings-calendar/hubg"
       ]
     },
     {
       "ticker": "MODV",
-      "reason": "Calendar listing unsupported and stale; company emerged from Chapter 11 privately owned.",
+      "reason": "Calendar listing is stale; common shares canceled December 29, 2025.",
       "sources": [
-        "https://tapeboard.com/earnings-calendar",
-        "https://remitwright.com/blog/modivcare-after-chapter-11-what-changed-for-providers/"
+        "https://tapeboard.com/earnings-calendar?__tb_reload=1794725540546",
+        "https://www.sec.gov/Archives/edgar/data/1220754/000143774925038832/modv20251227_1512g.htm"
+      ]
+    },
+    {
+      "ticker": "AVXL",
+      "reason": "Company confirmed December 29 after close, outside window.",
+      "sources": [
+        "https://anavex.com/news/anavex-life-sciences-to-report-fiscal-fourth-quarter-and-full-year-2026-results-and-host-conference-call-on-tuesday-december-29-2026/"
       ]
     }
   ],
@@ -46,15 +52,15 @@
     "allocations": [],
     "unallocated_percent": 100,
     "excluded_for_reversal_risk": [],
-    "reason": "No names qualified for scoring.",
+    "reason": "No companies qualified for scoring.",
     "plain_statement": "This is a research prioritization model, not financial advice."
   },
   "consensus_method_note": {
     "passes_completed": false,
     "qualified_universe_count": 0,
     "disparity": null,
-    "limitation": "No qualified names, so independent passes and consensus averages are not applicable.",
-    "lessons_review": "Persistent memory unavailable; past lessons could not be reviewed. No method change claimed."
+    "limitation": "No qualified names; independent passes, averages and disparity are not applicable.",
+    "lessons_review": "Persistent memory unavailable; prior lessons could not be reviewed. No method change claimed."
   },
   "detailed_company_sections": [],
   "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
