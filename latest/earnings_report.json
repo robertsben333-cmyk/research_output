@@ -1,5 +1,5 @@
 {
-  "generation_timestamp": "2026-12-25T18:02:40.466Z",
+  "generation_timestamp": "2026-12-25T18:07:39.945Z",
   "covered_report_window": {
     "start": null,
     "end": "2026-12-28T09:30:00-05:00",
@@ -18,11 +18,11 @@
   "screening_notes": [
     {
       "ticker": "ENGN",
-      "reason": "Monday morning projected by MarketBeat; other calendars conflict and no company confirmation found; small-cap.",
+      "reason": "ATLAS claims confirmed Monday pre-open, but other calendars say estimated and one says time unannounced; no company confirmation located.",
       "sources": [
-        "https://www.marketbeat.com/earnings/next-week/",
-        "https://howmanytradingdays.com/earnings/today",
-        "https://www.etoro.com/en-us/investing/earnings-reports/"
+        "https://www.atlas-stocks.com/calendar/earnings/ENGN",
+        "https://bigearnings.ai/earnings/ENGN",
+        "https://therighttrader.com/earnings-calendar/engn"
       ]
     },
     {
@@ -36,8 +36,8 @@
       "ticker": "DRVN",
       "reason": "Friday projected after-close date conflicts with estimated Monday date; no confirmed timing located.",
       "sources": [
-        "https://nexqual.com/earnings/calendar%29",
-        "https://www.marketbeat.com/stocks/NASDAQ/DRVN/"
+        "https://nexqual.com/earnings/calendar",
+        "https://www.etoro.com/en-us/investing/earnings-reports/"
       ]
     },
     {
@@ -62,7 +62,8 @@
     "qualified_universe_count": 0,
     "disparity": null,
     "limitation": "Three passes, consensus averages, and disparity are not applicable to an empty universe.",
-    "lessons_review": "Persistent memory unavailable; prior lessons could not be reviewed. No method change claimed."
+    "lessons_review": "Persistent memory unavailable; prior lessons could not be reviewed. No method change claimed.",
+    "disparity_definition": "0-100 disagreement across independent passes, lower indicates tighter agreement; not calculated for an empty universe."
   },
   "detailed_company_sections": [],
   "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
