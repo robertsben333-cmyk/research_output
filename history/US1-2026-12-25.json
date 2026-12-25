@@ -1,0 +1,69 @@
+{
+  "generation_timestamp": "2026-12-25T18:02:40.466Z",
+  "covered_report_window": {
+    "start": null,
+    "end": "2026-12-28T09:30:00-05:00",
+    "description": "Friday December 25 is a market holiday, so there is no Friday close; review subsequent holiday and weekend announcements through before Monday December 28 U.S. open."
+  },
+  "report_type": "ranked_earnings_report",
+  "completion_status": "completed_empty_qualified_universe",
+  "market_context_summary": "Christmas closure follows shortened December 24 session; next regular open Monday December 28; holiday liquidity risk.",
+  "companies_reviewed_count": 0,
+  "companies_reviewed_count_definition": "Companies qualifying for independent detailed scoring; prospective calendar entries screened separately.",
+  "top_setups": {
+    "upward": [],
+    "downward": []
+  },
+  "ranked_companies": [],
+  "screening_notes": [
+    {
+      "ticker": "ENGN",
+      "reason": "Monday morning projected by MarketBeat; other calendars conflict and no company confirmation found; small-cap.",
+      "sources": [
+        "https://www.marketbeat.com/earnings/next-week/",
+        "https://howmanytradingdays.com/earnings/today",
+        "https://www.etoro.com/en-us/investing/earnings-reports/"
+      ]
+    },
+    {
+      "ticker": "CURR",
+      "reason": "Monday morning calendar listing; microcap and insufficient independent timing confirmation.",
+      "sources": [
+        "https://www.etoro.com/en-us/investing/earnings-reports/"
+      ]
+    },
+    {
+      "ticker": "DRVN",
+      "reason": "Friday projected after-close date conflicts with estimated Monday date; no confirmed timing located.",
+      "sources": [
+        "https://nexqual.com/earnings/calendar%29",
+        "https://www.marketbeat.com/stocks/NASDAQ/DRVN/"
+      ]
+    },
+    {
+      "ticker": "MODV",
+      "reason": "Calendar listing conflicts with SEC cancellation disclosure.",
+      "sources": [
+        "https://tapeboard.com/earnings-calendar",
+        "https://www.sec.gov/Archives/edgar/data/1220754/000143774925038832/modv20251227_1512g.htm"
+      ]
+    }
+  ],
+  "research_allocation_view": {
+    "qualified_names": [],
+    "allocations": [],
+    "unallocated_percent": 100,
+    "excluded_for_reversal_risk": [],
+    "reason": "No qualified names.",
+    "plain_statement": "This is a research prioritization model, not financial advice."
+  },
+  "consensus_method_note": {
+    "passes_completed": false,
+    "qualified_universe_count": 0,
+    "disparity": null,
+    "limitation": "Three passes, consensus averages, and disparity are not applicable to an empty universe.",
+    "lessons_review": "Persistent memory unavailable; prior lessons could not be reviewed. No method change claimed."
+  },
+  "detailed_company_sections": [],
+  "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
+}
