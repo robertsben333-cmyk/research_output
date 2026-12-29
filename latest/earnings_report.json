@@ -1,15 +1,15 @@
 {
-  "generation_timestamp": "2026-12-28 18:08:13 UTC",
+  "generation_timestamp": "2026-12-29T18:07:52.627Z",
   "covered_report_window": {
-    "start": "2026-12-28T16:00:00-05:00",
-    "end": "2026-12-29T09:30:00-05:00",
-    "description": "Monday December 28 after the close and Tuesday December 29 before the open, Eastern time."
+    "start": "2026-12-29T16:00:00-05:00",
+    "end": "2026-12-30T09:30:00-05:00",
+    "description": "Tuesday December 29 after close and Wednesday December 30 before open, Eastern time."
   },
   "report_type": "ranked_earnings_report",
   "completion_status": "completed_empty_qualified_universe",
-  "market_context_summary": "US stocks weakened Monday amid geopolitical developments and technology declines; December Federal Reserve minutes are due Wednesday.",
+  "market_context_summary": "US equities weakened amid technology and travel declines; Federal Reserve minutes are scheduled Wednesday.",
   "companies_reviewed_count": 0,
-  "companies_reviewed_count_definition": "Qualified for full independent scoring; four named candidates were screened and excluded.",
+  "companies_reviewed_count_definition": "Qualified for independent scoring; two confirmed reporters screened and excluded.",
   "top_setups": {
     "upward": [],
     "downward": []
@@ -17,35 +17,19 @@
   "ranked_companies": [],
   "screening_notes": [
     {
-      "ticker": "LMNR",
-      "reason": "Estimated December 28 after-close date contradicted by company announcement of January 11 after close.",
-      "sources": [
-        "https://finance.yahoo.com/markets/stocks/articles/limoneira-announce-fourth-quarter-full-151500258.html",
-        "https://www.marketbeat.com/earnings/reports/2026-12-28-limoneira-stock/"
-      ]
-    },
-    {
-      "ticker": "DRVN",
-      "reason": "Conflicting calendar timing; company reported delayed earnings and no set restatement timeline.",
-      "sources": [
-        "https://tickerterminal.com/lists/earnings-this-week",
-        "https://www.nasdaq.com/press-release/driven-brands-announces-financial-restatement-provides-update-third-quarter-2026"
-      ]
-    },
-    {
-      "ticker": "TAYD",
-      "reason": "Calendars conflict on date; December 29 premarket timing not independently confirmed.",
-      "sources": [
-        "https://tickzen.app/stock-analysis/earnings-calendar/tomorrow",
-        "https://www.marketbeat.com/earnings/reports/2026-12-30-taylor-devices-inc-stock/"
-      ]
-    },
-    {
       "ticker": "AVXL",
-      "reason": "Conflicting December 29 session reports; after-close listing is outside window.",
+      "reason": "Microcap, roughly $69 million; elevated volatility and conflicting options estimates.",
       "sources": [
-        "https://moments.market/earnings/",
-        "https://ndaq.com/events-calendar/"
+        "https://anavex.com/news/anavex-life-sciences-to-report-fiscal-fourth-quarter-and-full-year-2026-results-and-host-conference-call-on-tuesday-december-29-2026/",
+        "https://unusual-whales.ghost.io/unusual_blog/post/anavex-earnings-preview-implied-move-2026-12-29/"
+      ]
+    },
+    {
+      "ticker": "YRD",
+      "reason": "Microcap and thin trading; insufficient verified expectation and positioning data.",
+      "sources": [
+        "https://ir.yiren.com/2026-12-28-Yiren-Digital-to-Report-Third-Quarter-2026-Financial-Results-on-December-30%2C-2026",
+        "https://www.stocktitan.net/overview/YRD/"
       ]
     }
   ],
@@ -54,16 +38,16 @@
     "allocations": [],
     "unallocated_percent": 100,
     "excluded_for_reversal_risk": [],
-    "reason": "No names passed shared-universe timing checks.",
+    "reason": "No names passed shared-universe screening.",
     "plain_statement": "This is a research prioritization model, not financial advice."
   },
   "consensus_method_note": {
     "passes_completed": false,
     "qualified_universe_count": 0,
     "disparity": null,
-    "limitation": "Three independent scoring passes and consensus averages not applicable to an empty universe.",
-    "lessons_review": "Persistent memory unavailable; lessons could not be reviewed and no method change is claimed.",
-    "disparity_definition": "0 to 100 measure of disagreement between passes; lower indicates tighter agreement. Not computed for an empty universe."
+    "limitation": "No scores or independent passes for an empty universe.",
+    "lessons_review": "Persistent memory unavailable; no method change claimed.",
+    "disparity_definition": "0 to 100 measure of disagreement across passes; lower indicates tighter agreement."
   },
   "detailed_company_sections": [],
   "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
