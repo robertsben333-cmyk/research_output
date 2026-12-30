@@ -1,15 +1,15 @@
 {
-  "generation_timestamp": "2026-12-29T18:07:52.627Z",
+  "generation_timestamp": "2026-12-30T18:02:49.625Z",
   "covered_report_window": {
-    "start": "2026-12-29T16:00:00-05:00",
-    "end": "2026-12-30T09:30:00-05:00",
-    "description": "Tuesday December 29 after close and Wednesday December 30 before open, Eastern time."
+    "start": "2026-12-30T16:00:00-05:00",
+    "end": "2026-12-31T09:30:00-05:00",
+    "description": "Wednesday December 30 after close through Thursday December 31 before open, Eastern time."
   },
   "report_type": "ranked_earnings_report",
   "completion_status": "completed_empty_qualified_universe",
-  "market_context_summary": "US equities weakened amid technology and travel declines; Federal Reserve minutes are scheduled Wednesday.",
+  "market_context_summary": "Holiday-shortened week; December Federal Reserve minutes scheduled at 2 p.m. ET; January 1 US markets closed.",
   "companies_reviewed_count": 0,
-  "companies_reviewed_count_definition": "Qualified for independent scoring; two confirmed reporters screened and excluded.",
+  "companies_reviewed_count_definition": "Companies qualified for independent scoring; calendar candidates screened but none qualified.",
   "top_setups": {
     "upward": [],
     "downward": []
@@ -17,19 +17,20 @@
   "ranked_companies": [],
   "screening_notes": [
     {
-      "ticker": "AVXL",
-      "reason": "Microcap, roughly $69 million; elevated volatility and conflicting options estimates.",
+      "ticker": "NRT",
+      "reason": "Calendar lists after-close but no company confirmation found; another calendar omits timing.",
       "sources": [
-        "https://anavex.com/news/anavex-life-sciences-to-report-fiscal-fourth-quarter-and-full-year-2026-results-and-host-conference-call-on-tuesday-december-29-2026/",
-        "https://unusual-whales.ghost.io/unusual_blog/post/anavex-earnings-preview-implied-move-2026-12-29/"
+        "https://bigearnings.ai/earnings/today",
+        "https://www.atlas-stocks.com/calendar/earnings"
       ]
     },
     {
-      "ticker": "YRD",
-      "reason": "Microcap and thin trading; insufficient verified expectation and positioning data.",
+      "ticker": "MKC, ACN, AYI",
+      "reason": "Single calendar lists before open, but competing calendars contradict or list later dates; entries not independently confirmed.",
       "sources": [
-        "https://ir.yiren.com/2026-12-28-Yiren-Digital-to-Report-Third-Quarter-2026-Financial-Results-on-December-30%2C-2026",
-        "https://www.stocktitan.net/overview/YRD/"
+        "https://delta.earningswhispers.com/calendar/20261231/1",
+        "https://earningsmoves.com/tomorrow/",
+        "https://www.atlas-stocks.com/calendar/earnings"
       ]
     }
   ],
@@ -38,7 +39,7 @@
     "allocations": [],
     "unallocated_percent": 100,
     "excluded_for_reversal_risk": [],
-    "reason": "No names passed shared-universe screening.",
+    "reason": "No names passed timing and evidence screening.",
     "plain_statement": "This is a research prioritization model, not financial advice."
   },
   "consensus_method_note": {
