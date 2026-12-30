@@ -1,15 +1,15 @@
 {
-  "generation_timestamp": "2026-12-30T18:02:49.625Z",
+  "generation_timestamp": "2026-12-30T18:07:40Z",
   "covered_report_window": {
     "start": "2026-12-30T16:00:00-05:00",
     "end": "2026-12-31T09:30:00-05:00",
-    "description": "Wednesday December 30 after close through Thursday December 31 before open, Eastern time."
+    "description": "Wednesday December 30 after US market close through Thursday December 31 before US market open, Eastern time."
   },
   "report_type": "ranked_earnings_report",
   "completion_status": "completed_empty_qualified_universe",
-  "market_context_summary": "Holiday-shortened week; December Federal Reserve minutes scheduled at 2 p.m. ET; January 1 US markets closed.",
+  "market_context_summary": "Holiday-shortened week; December Federal Reserve minutes scheduled at 2 p.m. ET; equities closed January 1.",
   "companies_reviewed_count": 0,
-  "companies_reviewed_count_definition": "Companies qualified for independent scoring; calendar candidates screened but none qualified.",
+  "companies_reviewed_count_definition": "Companies qualifying for independent scoring; six named calendar candidates screened, none qualified.",
   "top_setups": {
     "upward": [],
     "downward": []
@@ -17,20 +17,48 @@
   "ranked_companies": [],
   "screening_notes": [
     {
-      "ticker": "NRT",
-      "reason": "Calendar lists after-close but no company confirmation found; another calendar omits timing.",
+      "ticker": "BSET",
+      "reason": "After-close calendar listing is unconfirmed and conflicts with another calendar showing no after-close releases; company confirmation not found.",
       "sources": [
-        "https://bigearnings.ai/earnings/today",
-        "https://www.atlas-stocks.com/calendar/earnings"
+        "https://delta.earningswhispers.com/calendar/20261230/3",
+        "https://therighttrader.com/earnings-calendar/today",
+        "https://investors.bassettfurniture.com/press-releases"
       ]
     },
     {
-      "ticker": "MKC, ACN, AYI",
-      "reason": "Single calendar lists before open, but competing calendars contradict or list later dates; entries not independently confirmed.",
+      "ticker": "MKC",
+      "reason": "Company announced January 28, 2027 results, outside the window.",
       "sources": [
-        "https://delta.earningswhispers.com/calendar/20261231/1",
-        "https://earningsmoves.com/tomorrow/",
-        "https://www.atlas-stocks.com/calendar/earnings"
+        "https://www.prnewswire.com/news-releases/mccormick--company-to-report-2026-fourth-quarter-financial-results-on-january-28-2027-302976355.html"
+      ]
+    },
+    {
+      "ticker": "AVXL",
+      "reason": "Already reported December 29.",
+      "sources": [
+        "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/"
+      ]
+    },
+    {
+      "ticker": "JOB",
+      "reason": "Already reported December 29.",
+      "sources": [
+        "https://ir.geegroup.com/"
+      ]
+    },
+    {
+      "ticker": "BLIN",
+      "reason": "Already reported December 23.",
+      "sources": [
+        "https://www.bridgeline.com/press/bridgeline-announces-financial-results-for-the-fourth-quarter-and-fiscal-year-2026"
+      ]
+    },
+    {
+      "ticker": "NRT",
+      "reason": "Timing not independently confirmed and calendar displays no time.",
+      "sources": [
+        "https://www.atlas-stocks.com/calendar/earnings",
+        "https://therighttrader.com/earnings-calendar/today"
       ]
     }
   ],
@@ -46,9 +74,9 @@
     "passes_completed": false,
     "qualified_universe_count": 0,
     "disparity": null,
-    "limitation": "No scores or independent passes for an empty universe.",
-    "lessons_review": "Persistent memory unavailable; no method change claimed.",
-    "disparity_definition": "0 to 100 measure of disagreement across passes; lower indicates tighter agreement."
+    "limitation": "No independent scoring passes or consensus can be calculated for an empty qualified universe.",
+    "lessons_review": "Persistent memory unavailable; no lessons review or method change claimed.",
+    "disparity_definition": "0 to 100 measure of disagreement across independent passes; lower indicates tighter agreement."
   },
   "detailed_company_sections": [],
   "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
