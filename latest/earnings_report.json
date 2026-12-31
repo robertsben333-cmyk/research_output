@@ -1,15 +1,15 @@
 {
-  "generation_timestamp": "2026-12-30T18:07:40Z",
+  "generation_timestamp": "2026-12-31T18:02:45.772Z",
   "covered_report_window": {
-    "start": "2026-12-30T16:00:00-05:00",
-    "end": "2026-12-31T09:30:00-05:00",
-    "description": "Wednesday December 30 after US market close through Thursday December 31 before US market open, Eastern time."
+    "start": "2026-12-31T16:00:00-05:00",
+    "end": "2027-01-04T09:30:00-05:00",
+    "description": "December 31 after U.S. market close and January 4 before U.S. market open, Eastern time."
   },
   "report_type": "ranked_earnings_report",
   "completion_status": "completed_empty_qualified_universe",
-  "market_context_summary": "Holiday-shortened week; December Federal Reserve minutes scheduled at 2 p.m. ET; equities closed January 1.",
+  "market_context_summary": "Holiday-thinned trading; U.S. stocks closed January 1; equities were lower and oil higher on December 31.",
   "companies_reviewed_count": 0,
-  "companies_reviewed_count_definition": "Companies qualifying for independent scoring; six named calendar candidates screened, none qualified.",
+  "companies_reviewed_count_definition": "Number of companies qualifying for scoring; calendar candidates screened but none qualified.",
   "top_setups": {
     "upward": [],
     "downward": []
@@ -17,48 +17,42 @@
   "ranked_companies": [],
   "screening_notes": [
     {
-      "ticker": "BSET",
-      "reason": "After-close calendar listing is unconfirmed and conflicts with another calendar showing no after-close releases; company confirmation not found.",
-      "sources": [
-        "https://delta.earningswhispers.com/calendar/20261230/3",
-        "https://therighttrader.com/earnings-calendar/today",
-        "https://investors.bassettfurniture.com/press-releases"
-      ]
-    },
-    {
       "ticker": "MKC",
-      "reason": "Company announced January 28, 2027 results, outside the window.",
+      "reason": "Calendar time unset; company's announcement schedules results call January 28, outside window.",
       "sources": [
+        "https://streetalpha.app/earnings-calendar",
         "https://www.prnewswire.com/news-releases/mccormick--company-to-report-2026-fourth-quarter-financial-results-on-january-28-2027-302976355.html"
       ]
     },
     {
-      "ticker": "AVXL",
-      "reason": "Already reported December 29.",
+      "ticker": "FEAM",
+      "reason": "One calendar lists after close; absent from confirmed calendar and timing unverified.",
       "sources": [
-        "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/"
+        "https://streetalpha.app/earnings-calendar",
+        "https://www.earningswhispers.com/calweek/20261207"
       ]
     },
     {
-      "ticker": "JOB",
-      "reason": "Already reported December 29.",
+      "ticker": "CURR",
+      "reason": "Before-open listing not corroborated by confirmed-calendar list; insufficient timing and evidence.",
       "sources": [
-        "https://ir.geegroup.com/"
+        "https://www.atlas-stocks.com/calendar/earnings/day/2027-01-04",
+        "https://www.earningswhispers.com/calweek/20270104"
       ]
     },
     {
-      "ticker": "BLIN",
-      "reason": "Already reported December 23.",
+      "ticker": "GDEV",
+      "reason": "Conflicting calendars and insufficient confirmation of timing.",
       "sources": [
-        "https://www.bridgeline.com/press/bridgeline-announces-financial-results-for-the-fourth-quarter-and-fiscal-year-2026"
+        "https://www.atlas-stocks.com/calendar/earnings/day/2027-01-04",
+        "https://therighttrader.com/earnings-calendar/tomorrow"
       ]
     },
     {
-      "ticker": "NRT",
-      "reason": "Timing not independently confirmed and calendar displays no time.",
+      "ticker": "DRVN",
+      "reason": "Listed January 4 after close, outside the window.",
       "sources": [
-        "https://www.atlas-stocks.com/calendar/earnings",
-        "https://therighttrader.com/earnings-calendar/today"
+        "https://tickerterminal.com/lists/earnings-this-week"
       ]
     }
   ],
@@ -67,14 +61,14 @@
     "allocations": [],
     "unallocated_percent": 100,
     "excluded_for_reversal_risk": [],
-    "reason": "No names passed timing and evidence screening.",
+    "reason": "No names passed shared-universe screening.",
     "plain_statement": "This is a research prioritization model, not financial advice."
   },
   "consensus_method_note": {
     "passes_completed": false,
     "qualified_universe_count": 0,
     "disparity": null,
-    "limitation": "No independent scoring passes or consensus can be calculated for an empty qualified universe.",
+    "limitation": "No independent passes, averaged scores, or disparity can be calculated for an empty qualified universe.",
     "lessons_review": "Persistent memory unavailable; no lessons review or method change claimed.",
     "disparity_definition": "0 to 100 measure of disagreement across independent passes; lower indicates tighter agreement."
   },
