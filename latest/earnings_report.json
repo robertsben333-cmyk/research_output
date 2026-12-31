@@ -1,5 +1,5 @@
 {
-  "generation_timestamp": "2026-12-31T18:02:45.772Z",
+  "generation_timestamp": "2026-12-31T18:07:52.628Z",
   "covered_report_window": {
     "start": "2026-12-31T16:00:00-05:00",
     "end": "2027-01-04T09:30:00-05:00",
@@ -7,7 +7,7 @@
   },
   "report_type": "ranked_earnings_report",
   "completion_status": "completed_empty_qualified_universe",
-  "market_context_summary": "Holiday-thinned trading; U.S. stocks closed January 1; equities were lower and oil higher on December 31.",
+  "market_context_summary": "New Year's Day exchange closure and weekend; U.S. equities fell and oil rose in holiday-thinned December 31 trading.",
   "companies_reviewed_count": 0,
   "companies_reviewed_count_definition": "Number of companies qualifying for scoring; calendar candidates screened but none qualified.",
   "top_setups": {
@@ -53,6 +53,21 @@
       "reason": "Listed January 4 after close, outside the window.",
       "sources": [
         "https://tickerterminal.com/lists/earnings-this-week"
+      ]
+    },
+    {
+      "ticker": "ANGO",
+      "reason": "One calendar lists January 4 with no time; company confirms January 5 before open, outside window.",
+      "sources": [
+        "https://tapeboard.com/earnings-calendar?__tb_reload=1795100429379",
+        "https://investors.angiodynamics.com/node/23806/pdf"
+      ]
+    },
+    {
+      "ticker": "DJCO",
+      "reason": "January 4 timing not specified; no qualifying session confirmation.",
+      "sources": [
+        "https://metacap.si/calendar/earnings/week/2027-01-04/"
       ]
     }
   ],
