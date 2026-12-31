@@ -1,0 +1,92 @@
+{
+  "generation_timestamp": "2026-12-31T18:07:52.628Z",
+  "covered_report_window": {
+    "start": "2026-12-31T16:00:00-05:00",
+    "end": "2027-01-04T09:30:00-05:00",
+    "description": "December 31 after U.S. market close and January 4 before U.S. market open, Eastern time."
+  },
+  "report_type": "ranked_earnings_report",
+  "completion_status": "completed_empty_qualified_universe",
+  "market_context_summary": "New Year's Day exchange closure and weekend; U.S. equities fell and oil rose in holiday-thinned December 31 trading.",
+  "companies_reviewed_count": 0,
+  "companies_reviewed_count_definition": "Number of companies qualifying for scoring; calendar candidates screened but none qualified.",
+  "top_setups": {
+    "upward": [],
+    "downward": []
+  },
+  "ranked_companies": [],
+  "screening_notes": [
+    {
+      "ticker": "MKC",
+      "reason": "Calendar time unset; company's announcement schedules results call January 28, outside window.",
+      "sources": [
+        "https://streetalpha.app/earnings-calendar",
+        "https://www.prnewswire.com/news-releases/mccormick--company-to-report-2026-fourth-quarter-financial-results-on-january-28-2027-302976355.html"
+      ]
+    },
+    {
+      "ticker": "FEAM",
+      "reason": "One calendar lists after close; absent from confirmed calendar and timing unverified.",
+      "sources": [
+        "https://streetalpha.app/earnings-calendar",
+        "https://www.earningswhispers.com/calweek/20261207"
+      ]
+    },
+    {
+      "ticker": "CURR",
+      "reason": "Before-open listing not corroborated by confirmed-calendar list; insufficient timing and evidence.",
+      "sources": [
+        "https://www.atlas-stocks.com/calendar/earnings/day/2027-01-04",
+        "https://www.earningswhispers.com/calweek/20270104"
+      ]
+    },
+    {
+      "ticker": "GDEV",
+      "reason": "Conflicting calendars and insufficient confirmation of timing.",
+      "sources": [
+        "https://www.atlas-stocks.com/calendar/earnings/day/2027-01-04",
+        "https://therighttrader.com/earnings-calendar/tomorrow"
+      ]
+    },
+    {
+      "ticker": "DRVN",
+      "reason": "Listed January 4 after close, outside the window.",
+      "sources": [
+        "https://tickerterminal.com/lists/earnings-this-week"
+      ]
+    },
+    {
+      "ticker": "ANGO",
+      "reason": "One calendar lists January 4 with no time; company confirms January 5 before open, outside window.",
+      "sources": [
+        "https://tapeboard.com/earnings-calendar?__tb_reload=1795100429379",
+        "https://investors.angiodynamics.com/node/23806/pdf"
+      ]
+    },
+    {
+      "ticker": "DJCO",
+      "reason": "January 4 timing not specified; no qualifying session confirmation.",
+      "sources": [
+        "https://metacap.si/calendar/earnings/week/2027-01-04/"
+      ]
+    }
+  ],
+  "research_allocation_view": {
+    "qualified_names": [],
+    "allocations": [],
+    "unallocated_percent": 100,
+    "excluded_for_reversal_risk": [],
+    "reason": "No names passed shared-universe screening.",
+    "plain_statement": "This is a research prioritization model, not financial advice."
+  },
+  "consensus_method_note": {
+    "passes_completed": false,
+    "qualified_universe_count": 0,
+    "disparity": null,
+    "limitation": "No independent passes, averaged scores, or disparity can be calculated for an empty qualified universe.",
+    "lessons_review": "Persistent memory unavailable; no lessons review or method change claimed.",
+    "disparity_definition": "0 to 100 measure of disagreement across independent passes; lower indicates tighter agreement."
+  },
+  "detailed_company_sections": [],
+  "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
+}
