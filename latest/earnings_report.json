@@ -1,13 +1,13 @@
 {
-  "generation_timestamp": "2027-01-01T18:02:51.428Z",
+  "generation_timestamp": "2027-01-01T18:07:00Z",
   "covered_report_window": {
-    "start": "2027-01-01T13:02:01-05:00",
+    "start": "2027-01-01T13:07:00-05:00",
     "end": "2027-01-04T09:30:00-05:00",
-    "description": "From the Friday New Year's Day holiday run through Monday January 4 before the U.S. open; no Friday market close occurs."
+    "description": "From the Friday January 1 New Year's Day holiday run through Monday January 4 before the 9:30 a.m. U.S. regular open; no Friday equity market close occurs."
   },
   "report_type": "ranked_earnings_report",
   "completion_status": "completed_empty_qualified_universe",
-  "market_context_summary": "NYSE closed January 1 for New Year's Day; next regular session January 4. S&P 500 fell December 31 amid holiday-thinned trading.",
+  "market_context_summary": "NYSE closed January 1 for New Year's Day; next regular session January 4. Upcoming economic data and holiday trading conditions add macro uncertainty.",
   "companies_reviewed_count": 0,
   "companies_reviewed_count_definition": "Companies qualifying for detailed scoring; calendar candidates were screened and none qualified.",
   "top_setups": {
