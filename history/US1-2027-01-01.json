@@ -1,0 +1,70 @@
+{
+  "generation_timestamp": "2027-01-01T18:02:51.428Z",
+  "covered_report_window": {
+    "start": "2027-01-01T13:02:01-05:00",
+    "end": "2027-01-04T09:30:00-05:00",
+    "description": "From the Friday New Year's Day holiday run through Monday January 4 before the U.S. open; no Friday market close occurs."
+  },
+  "report_type": "ranked_earnings_report",
+  "completion_status": "completed_empty_qualified_universe",
+  "market_context_summary": "NYSE closed January 1 for New Year's Day; next regular session January 4. S&P 500 fell December 31 amid holiday-thinned trading.",
+  "companies_reviewed_count": 0,
+  "companies_reviewed_count_definition": "Companies qualifying for detailed scoring; calendar candidates were screened and none qualified.",
+  "top_setups": {
+    "upward": [],
+    "downward": []
+  },
+  "ranked_companies": [],
+  "screening_notes": [
+    {
+      "ticker": "CURR",
+      "reason": "Before-open calendar listings but approximately $63 million market capitalization and weak confirmation; excluded at shared-universe screen.",
+      "sources": [
+        "https://therighttrader.com/earnings-calendar/tomorrow",
+        "https://tradetastic.io/stocks/curr/"
+      ]
+    },
+    {
+      "ticker": "ENGN",
+      "reason": "Estimated rather than confirmed date; sources conflict on release session.",
+      "sources": [
+        "https://therighttrader.com/earnings-calendar/engn",
+        "https://www.marketbeat.com/stocks/NASDAQ/ENGN/earnings/",
+        "https://therighttrader.com/earnings-calendar/tomorrow"
+      ]
+    },
+    {
+      "ticker": "GDEV",
+      "reason": "Calendar sources disagree on whether session is before open or unstated.",
+      "sources": [
+        "https://therighttrader.com/earnings-calendar/tomorrow",
+        "https://www.atlas-stocks.com/calendar/earnings/GDEV"
+      ]
+    },
+    {
+      "ticker": "AMPG",
+      "reason": "January 4 after close is outside window.",
+      "sources": [
+        "https://tapeboard.com/earnings-calendar"
+      ]
+    }
+  ],
+  "research_allocation_view": {
+    "qualified_names": [],
+    "allocations": [],
+    "unallocated_percent": 100,
+    "excluded_for_reversal_risk": [],
+    "reason": "No companies passed the shared-universe screen; no reversal scores were assigned.",
+    "plain_statement": "This is a research prioritization model, not financial advice."
+  },
+  "consensus_method_note": {
+    "passes_completed": false,
+    "qualified_universe_count": 0,
+    "disparity": null,
+    "limitation": "Three independent passes and consensus scores are not applicable to an empty qualified universe.",
+    "lessons_review": "Persistent memory unavailable; no lessons review or method change claimed.",
+    "disparity_definition": "0 to 100 measure of disagreement between independent research passes; lower indicates tighter agreement."
+  },
+  "detailed_company_sections": [],
+  "disclaimer_text": "This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone."
+}
